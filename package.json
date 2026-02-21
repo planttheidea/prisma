@@ -25,12 +25,12 @@
     "lodash": "^4.17.4",
     "optimize-js-plugin": "^0.0.4",
     "react": "16.2.0",
-    "react-dev-utils": "^5.0.0",
+    "react-dev-utils": "^11.0.4",
     "react-dom": "16.2.0",
     "react-hot-loader": "^4.0.0-beta.14",
     "styled-components": "^2.4.0",
     "webpack": "3.10.0",
-    "webpack-dev-server": "2.11.0"
+    "webpack-dev-server": "5.2.1"
   },
   "homepage": "https://github.com/rapid7/prisma#readme",
   "keywords": [
